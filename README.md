@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Supriya Manna!
 
-<!--
-**supriya-manna-dev26/supriya-manna-dev26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer | CST Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science and Technology student interested in programming, web development, and data analytics.
+
+🙋‍♀️ About Me
+
+- 🎓 Computer Science & Technology Student
+- 💻 Passionate about Coding and Technology
+- 🌱 Learning Python, Java and Data Analytics
+- 🚀 Building practical software projects
+- 🎯 Aspiring Software Developer
+
+🛠️ My Technical Skills
+
+- Programming: Python, Java, C
+- Web Development: HTML, CSS
+- Database: SQL
+- Tools: Git, GitHub
+
+📂 My Projects
+
+- QuizArena – Online Quiz Portal
+  
+
+📫 Connect With Me
+
+- GitHub: "Supriya Manna" (https://github.com/supriya-manna-dev26)
+
+🌟 My Goal
+
+Keep Learning | Keep Building | Keep Growing 🚀
+
+---
+
+⭐ Thanks for visiting my profile!
